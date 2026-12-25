@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "upstream": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "upstream",
+      "options": {
+        "baseURL": "http://127.0.0.1:8787/v1",
+        "apiKey": "{env:API_KEY}"
+      },
+      "models": {
+        "your-model": {
+          "name": "Your Model"
+        }
+      }
+    }
+  },
+  "model": "upstream/your-model"
+}

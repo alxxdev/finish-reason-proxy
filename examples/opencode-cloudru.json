@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "cloudru": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "cloudru",
+      "options": {
+        "baseURL": "http://127.0.0.1:8787/v1",
+        "apiKey": "{env:API_KEY}"
+      },
+      "models": {
+        "GigaChat/GigaChat-4-708B-A41": {
+          "name": "GigaChat 4"
+        }
+      }
+    }
+  },
+  "model": "cloudru/GigaChat/GigaChat-4-708B-A41"
+}
